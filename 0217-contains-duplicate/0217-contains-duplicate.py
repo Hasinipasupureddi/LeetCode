@@ -1,3 +1,3 @@
-class Solution:
-    def containsDuplicate(self, nums: List[int]) -> bool:
+class Solution(object):
+    def containsDuplicate(self, nums):
         return len(set(nums))<len(nums)
